@@ -8,6 +8,7 @@
   "account.notConfigured": "L’accesso non è disponibile in questa versione.",
   "account.password": "Password",
   "account.privacy": "Puoi organizzare le foto offline senza accedere. Le foto non vengono caricate online.",
+  "account.privacyPolicy": "Informativa sulla privacy",
   "account.rateLimited": "Troppe richieste. Riprova tra poco.",
   "account.sessionExpired": "La sessione è scaduta. Accedi di nuovo.",
   "account.signIn": "Accedi",

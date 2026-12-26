@@ -8,6 +8,7 @@
   "account.notConfigured": "El inicio de sesión no está disponible en esta versión.",
   "account.password": "Contraseña",
   "account.privacy": "Puedes organizar tus fotos sin conexión y sin iniciar sesión. Las fotos no se suben.",
+  "account.privacyPolicy": "Política de privacidad",
   "account.rateLimited": "Demasiadas solicitudes. Vuelve a intentarlo más tarde.",
   "account.sessionExpired": "Tu sesión ha caducado. Vuelve a iniciar sesión.",
   "account.signIn": "Iniciar sesión",

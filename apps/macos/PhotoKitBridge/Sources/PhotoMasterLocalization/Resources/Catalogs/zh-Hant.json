@@ -8,6 +8,7 @@
   "account.notConfigured": "此版本無法登入。",
   "account.password": "密碼",
   "account.privacy": "無需登入即可離線整理照片。照片不會上傳。",
+  "account.privacyPolicy": "隱私權政策",
   "account.rateLimited": "要求過於頻繁。請稍後再試。",
   "account.sessionExpired": "登入已過期。請重新登入。",
   "account.signIn": "登入",

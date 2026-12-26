@@ -8,6 +8,7 @@
   "account.notConfigured": "Sign-in is unavailable in this build.",
   "account.password": "Password",
   "account.privacy": "You can organize photos offline without signing in. PhotoMaster won’t upload your photos.",
+  "account.privacyPolicy": "Privacy Policy",
   "account.rateLimited": "Too many requests. Wait a moment and try again.",
   "account.sessionExpired": "Your session expired. Sign in again.",
   "account.signIn": "Sign in",

@@ -8,6 +8,7 @@
   "account.notConfigured": "이 버전에서는 로그인을 사용할 수 없습니다.",
   "account.password": "비밀번호",
   "account.privacy": "로그인하지 않아도 오프라인에서 사진을 정리할 수 있습니다. 사진은 업로드하지 않습니다.",
+  "account.privacyPolicy": "개인정보처리방침",
   "account.rateLimited": "요청이 너무 많습니다. 잠시 후 다시 시도하세요.",
   "account.sessionExpired": "로그인이 만료되었습니다. 다시 로그인하세요.",
   "account.signIn": "로그인",

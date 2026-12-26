@@ -8,6 +8,7 @@
   "account.notConfigured": "此版本暂不支持登录。",
   "account.password": "密码",
   "account.privacy": "无需登录即可离线整理照片。照片不会上传。",
+  "account.privacyPolicy": "隐私政策",
   "account.rateLimited": "请求过于频繁。请稍后重试。",
   "account.sessionExpired": "登录已过期。请重新登录。",
   "account.signIn": "登录",

@@ -8,6 +8,7 @@
   "account.notConfigured": "Die Anmeldung ist in dieser Version nicht verfügbar.",
   "account.password": "Passwort",
   "account.privacy": "Du kannst Fotos ohne Anmeldung offline sortieren. Fotos werden nicht hochgeladen.",
+  "account.privacyPolicy": "Datenschutzrichtlinie",
   "account.rateLimited": "Zu viele Anfragen. Versuche es später erneut.",
   "account.sessionExpired": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
   "account.signIn": "Anmelden",

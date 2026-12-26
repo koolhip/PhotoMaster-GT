@@ -8,6 +8,7 @@
   "account.notConfigured": "このバージョンではログインできません。",
   "account.password": "パスワード",
   "account.privacy": "ログインせずにオフラインで写真を整理できます。写真はアップロードされません。",
+  "account.privacyPolicy": "プライバシーポリシー",
   "account.rateLimited": "リクエストが多すぎます。しばらくしてからお試しください。",
   "account.sessionExpired": "セッションが切れました。再度ログインしてください。",
   "account.signIn": "ログイン",

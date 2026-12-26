@@ -8,6 +8,7 @@
   "account.notConfigured": "La connexion est indisponible dans cette version.",
   "account.password": "Mot de passe",
   "account.privacy": "Vous pouvez trier vos photos hors ligne sans vous connecter. Vos photos ne sont pas envoyées.",
+  "account.privacyPolicy": "Politique de confidentialité",
   "account.rateLimited": "Trop de demandes. Réessayez dans quelques instants.",
   "account.sessionExpired": "Votre session a expiré. Reconnectez-vous.",
   "account.signIn": "Se connecter",

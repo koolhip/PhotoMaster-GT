@@ -68,6 +68,12 @@ struct AccountView: View {
                 .font(.callout)
                 .foregroundStyle(WorkspaceColor.muted)
                 .fixedSize(horizontal: false, vertical: true)
+            if let policy = URL(string: "https://github.com/koolhip/PhotoMaster-GT/blob/main/PRIVACY.md") {
+                Link(AppL10n.message("account.privacyPolicy"), destination: policy)
+                    .font(.callout)
+                    .buttonStyle(.link)
+                    .accessibilityIdentifier("account.privacyPolicy")
+            }
         }
         .textFieldStyle(.plain)
         .foregroundStyle(WorkspaceColor.ink)

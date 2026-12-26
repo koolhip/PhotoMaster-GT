@@ -8,6 +8,7 @@
   "account.notConfigured": "O login não está disponível nesta versão.",
   "account.password": "Senha",
   "account.privacy": "Você pode organizar fotos offline sem entrar na conta. As fotos não são enviadas.",
+  "account.privacyPolicy": "Política de Privacidade",
   "account.rateLimited": "Muitas solicitações. Aguarde e tente novamente.",
   "account.sessionExpired": "A sessão expirou. Entre novamente.",
   "account.signIn": "Entrar",
