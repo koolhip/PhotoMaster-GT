@@ -1,0 +1,38 @@
+name: duplicate-photo-app
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: 1.90.0
+          components: rustfmt, clippy
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo test --workspace --locked
+      - run: swift test --package-path apps/macos/PhotoKitBridge
+      - run: command -v pkg-config || brew install pkgconf
+      - run: ./scripts/build-macos-app.sh
+      - name: Exercise the actual duplicate-only bundle and crash boundaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          swiftc -O qa/fixtures/photo-comparison/generate.swift -o "$RUNNER_TEMP/photo-fixtures"
+          export PM_PHOTO_FIXTURE_GENERATOR="$RUNNER_TEMP/photo-fixtures"
+          export PM_DUPLICATE_ONLY_APP="$PWD/dist/PhotoMaster GT.app"
+          export PM_COMPARE_EXECUTABLE="$PM_DUPLICATE_ONLY_APP/Contents/Resources/bin/pm-compare"
+          export PM_CLI_EXECUTABLE="$PM_COMPARE_EXECUTABLE"
+          export PM_COMPARISON_HELPER="$PM_DUPLICATE_ONLY_APP/Contents/Helpers/PhotoMasterComparisonHelper.app/Contents/MacOS/PhotoMasterComparisonHelper"
+          export PM_PREVIEW_HELPER="$PM_DUPLICATE_ONLY_APP/Contents/Helpers/PhotoMasterPreviewHelper.app/Contents/MacOS/PhotoMasterPreviewHelper"
+          export PM_ORGANIZATION_CRASH_TESTS=1
+          uv run --locked pytest qa/contracts -q
+          swift test --package-path apps/macos/PhotoMasterApp
